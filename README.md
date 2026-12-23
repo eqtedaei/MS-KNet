@@ -5,7 +5,6 @@
 MS-KNet estimates the blur kernel of a single blurry photo (blind) with a coarse-to-fine transformer (3 pyramid levels,
 shared 3+3-layer transformer, physics-based refinement head, 17.06 M parameters, ~0.1 s per image on a GPU).
 The estimated kernel is then used by the FHLP non-blind solver to deblur the image.
-Course project, Deep Learning for Visual Computing, INF-UFRGS.
 
 ## Try it on your images
 **Colab (no installation):** click the badge above, run all cells, upload your photos.
